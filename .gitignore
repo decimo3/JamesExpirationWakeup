@@ -1,0 +1,10 @@
+venv
+data
+build
+dist
+
+*.log
+*.pyc
+*.xlsx
+
+__pycache__
