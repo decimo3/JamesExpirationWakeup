@@ -18,5 +18,5 @@ BASE_FOLDER = (
 )
 
 # Load configuration file
-configuration_filepath = os.path.join(BASE_FOLDER, APPNAME + '.conf')
+configuration_filepath = os.path.join(BASE_FOLDER, 'config.ini')
 CONFIGS = dotenv_values(configuration_filepath)
