@@ -6,5 +6,6 @@ dist
 *.log
 *.pyc
 *.xlsx
+*.spec
 
 __pycache__
