@@ -3,7 +3,7 @@ from types import TracebackType
 from typing import Optional, Type
 import smtplib
 from email.mime.text import MIMEText
-from .logs_handler import show_popup_debug, show_popup_info, show_popup_error
+from logs_handler import show_popup_debug, show_popup_info, show_popup_error
 
 class EmailHandler:
     ''' Class to handle with email connection sending '''

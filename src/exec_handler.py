@@ -1,6 +1,6 @@
 ''' Module to wrap calls to external programs '''
 import subprocess
-from .logs_handler import show_popup_error, show_popup_debug
+from logs_handler import show_popup_error, show_popup_debug
 
 def execute(*args: str) -> str:
     ''' Function to execute and return code and stdout '''

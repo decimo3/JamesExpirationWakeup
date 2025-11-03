@@ -2,12 +2,12 @@
 import sys
 import datetime
 import pandas
-from .conf_loader import CONFIGS
-from .logs_handler import show_popup_info
-from .init_banner import print_header_presentation
-from .task_handler import check_and_create_task_if_it_not_exists
-from .xlsx_viewer import get_dataframe_from_excel_file
-from .mail_sender import EmailHandler
+from conf_loader import CONFIGS
+from logs_handler import show_popup_info
+from init_banner import print_header_presentation
+from task_handler import check_and_create_task_if_it_not_exists
+from xlsx_viewer import get_dataframe_from_excel_file
+from mail_sender import EmailHandler
 
 if __name__ == '__main__':
     print_header_presentation()

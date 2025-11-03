@@ -1,8 +1,8 @@
 ''' Module to create and check if task exists '''
 import sys
-from .conf_loader import APPNAME
-from .exec_handler import execute
-from .logs_handler import show_popup_error, show_popup_info
+from conf_loader import APPNAME
+from exec_handler import execute
+from logs_handler import show_popup_error, show_popup_info
 
 # schtasks /Query /TN "Nome da Tarefa"
 # schtasks /Create /TN "MinhaTarefa" /TR "c:\script.bat" /SC DAILY /ST 09:00

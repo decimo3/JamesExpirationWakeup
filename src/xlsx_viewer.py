@@ -2,7 +2,7 @@
 import os
 import pandas
 import openpyxl
-from .logs_handler import show_popup_error, show_popup_info
+from logs_handler import show_popup_error, show_popup_info
 
 class WorkbookNotFoundError(Exception):
     ''' Custon Exception to tell that workbook could not be defined '''

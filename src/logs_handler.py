@@ -5,7 +5,7 @@ import logging
 from logging.handlers import RotatingFileHandler
 from typing import Type
 from tkinter import messagebox
-from .conf_loader import BASE_FOLDER, APPNAME, DEV_ENV
+from conf_loader import BASE_FOLDER, APPNAME, DEV_ENV
 
 logger = logging.getLogger(APPNAME)
 logspath = os.path.join(BASE_FOLDER, 'log')
